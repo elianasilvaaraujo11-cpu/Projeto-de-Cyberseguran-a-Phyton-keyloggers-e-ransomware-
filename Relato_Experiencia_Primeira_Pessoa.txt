@@ -1,0 +1,9 @@
+Durante esta atividade, trabalhei com Python para entender dois comportamentos associados a malwares, mas mantendo tudo em um ambiente controlado. Primeiro, preparei o projeto e conferi a dependência necessária para a parte de criptografia. Tive o cuidado de usar somente arquivos fictícios dentro da pasta do laboratório.
+
+Na simulação de ransomware, comecei criando três arquivos de teste. Depois executei a opção de criptografia e observei a geração da chave, dos arquivos com extensão .enc e de uma mensagem demonstrativa. Essa etapa deixou mais claro como um ransomware pode impedir o acesso aos arquivos. Em seguida, usei a opção de recuperação e confirmei que os três arquivos originais voltaram.
+
+Uma dificuldade foi entender a importância da chave: sem ela, não seria possível recuperar o conteúdo criptografado. Também precisei prestar atenção à organização das pastas e à ordem das etapas, para não misturar arquivos originais com arquivos já processados.
+
+Na parte do keylogger, usei uma versão segura em que digitei manualmente uma frase fictícia. O programa salvou a entrada em um arquivo TXT com data e horário. A implementação não captura o teclado inteiro nem envia informações por e-mail; preferi manter a demonstração local para não criar uma ferramenta de vigilância.
+
+Por fim, estudei as formas de prevenção, como antivírus, firewall, backups, sandboxing, atualizações e conscientização dos usuários. No geral, foi uma atividade interessante porque consegui relacionar conceitos teóricos com um teste prático. Tive alguns cuidados extras com a segurança e isso também fez parte do aprendizado: entender o funcionamento de uma ameaça é importante, mas saber limitar o teste e proteger os dados é tão importante quanto.
